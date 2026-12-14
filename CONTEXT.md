@@ -1,4 +1,4 @@
-# Discord–OpenCode Bridge
+# opencode-island
 
 A standalone bridge that relays messages between Discord threads and OpenCode AI coding sessions. Runs separately from OpenCode — connects to an existing `opencode serve` instance via its HTTP API.
 

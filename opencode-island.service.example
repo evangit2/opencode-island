@@ -1,5 +1,5 @@
 [Unit]
-Description=Discord–OpenCode bridge
+Description=opencode-island
 After=network-online.target
 Wants=network-online.target
 

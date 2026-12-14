@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# discord-opencode-island installer: deps, config, optional systemd service.
+# opencode-island installer: deps, config, optional systemd service.
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -23,11 +23,11 @@ else
 fi
 
 if [ "${1:-}" = "--systemd" ]; then
-  UNIT="$HOME/.config/systemd/user/discord-opencode-bridge.service"
+  UNIT="$HOME/.config/systemd/user/opencode-island.service"
   mkdir -p "$(dirname "$UNIT")"
-  sed "s|__WORKDIR__|$(pwd)|g; s|__BUN__|$(command -v bun)|g" bridge.service.example > "$UNIT"
+  sed "s|__WORKDIR__|$(pwd)|g; s|__BUN__|$(command -v bun)|g" opencode-island.service.example > "$UNIT"
   systemctl --user daemon-reload
-  systemctl --user enable --now discord-opencode-bridge.service
+  systemctl --user enable --now opencode-island.service
   echo "systemd user service installed and started."
 fi
 
