@@ -1,0 +1,32 @@
+{
+  "name": "opencode-island",
+  "version": "0.1.0",
+  "description": "Chat bridge for OpenCode with an isolated agent host: chat threads map to agent sessions, attachments relay both ways.",
+  "type": "module",
+  "module": "index.ts",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/evangit2/opencode-island"
+  },
+  "scripts": {
+    "bot": "bun src/index.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode-ai/sdk": "^1.14.48",
+    "commander": "^14.0.3",
+    "consola": "^3.4.2",
+    "discord.js": "^14.26.4",
+    "drizzle-orm": "^0.45.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "drizzle-kit": "^0.31.10",
+    "vite-plus": "^0.1.20"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
